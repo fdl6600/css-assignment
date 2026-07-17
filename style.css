@@ -105,3 +105,56 @@ nav ul li a:hover {
 nav ul li a:hover::after {
   right: 0;
 }
+
+nav {
+  background-color: var(--card);
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+section {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 32px;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow);
+}
+
+section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 14px;
+}
+
+#about {
+  background-color: var(--gold-tint);
+  border-left: 8px solid var(--gold);
+  padding: 24px 28px;
+}
+
+#about p::first-letter {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--gold);
+  float: left;
+  line-height: 0.85;
+  padding-right: 10px;
+  padding-top: 4px;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px 20px 30px;
+}
