@@ -51,3 +51,57 @@ header {
 header * {
   text-align: center;
 }
+
+h1, h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: var(--gold-light);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+p {
+  line-height: 1.6;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  position: relative;
+  padding-bottom: 6px;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--gold);
+  transition: right 0.25s ease;
+}
+
+nav ul li a:hover {
+  color: var(--gold);
+}
+
+nav ul li a:hover::after {
+  right: 0;
+}
