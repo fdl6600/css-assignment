@@ -239,12 +239,13 @@ main {
 }
 
 .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
   margin-bottom: 20px;
 }
 
 .form-group label {
-  display: block;
-  margin-bottom: 6px;
   font-weight: 600;
   font-size: 0.85rem;
   color: var(--ink);
