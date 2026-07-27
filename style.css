@@ -329,3 +329,27 @@ footer {
     padding: 22px;
   }
 }
+@media (max-width: 768px) {
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  main {
+    width: 95%;
+    padding: 20px 10px;
+  }
+
+  .form-container {
+    width: 100%;
+  }
+
+  .data-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+}
