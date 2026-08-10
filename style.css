@@ -1,355 +1,177 @@
-:root {
-  --ink: #12203e;
-  --ink-soft: #1e2f57;
-  --gold: #c69433;
-  --gold-light: #e9c874;
-  --gold-tint: #fbf1da;
-  --teal: #2f6f68;
-  --rust: #b1543a;
-  --card: #ffffff;
-  --border: #d9dde4;
-  --shadow: 0 10px 30px -12px rgba(18, 32, 62, 0.2);
-}
-
+/* =========================================================
+   1. RESET
+   ========================================================= */
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
+/* =========================================================
+   2. GLOBAL / BODY
+   ========================================================= */
 body {
+  margin: 0;
   background-color: #f4f4f9;
-  color: #333333;
+  color: #333333; /* global dark gray text */
   font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
-}
-
-header {
-  position: relative;
-  background:
-    repeating-linear-gradient(
-      to right,
-      rgba(255,255,255,.05) 0,
-      rgba(255,255,255,.05) 1px,
-      transparent 1px,
-      transparent 40px
-    ),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255,255,255,.05) 0,
-      rgba(255,255,255,.05) 1px,
-      transparent 1px,
-      transparent 40px
-    ),
-    linear-gradient(160deg, var(--ink), var(--ink-soft));
-  color: white;
-  text-align: center;
-  padding: 56px 20px 44px;
-  border-bottom: 4px solid var(--gold);
-}
-
-header * {
-  text-align: center;
-}
-
-h1, h2 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-weight: 800;
-  color: var(--ink);
-}
-
-header h1 {
-  color: #ffffff;
-  font-size: 2.3rem;
-  font-weight: 800;
-  letter-spacing: 0.01em;
-  margin-bottom: 10px;
-}
-
-header p {
-  color: var(--gold-light);
-  font-size: 1rem;
-  letter-spacing: 0.02em;
 }
 
 p {
   line-height: 1.6;
 }
 
-nav ul li a {
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 0.85rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink);
-  position: relative;
-  padding-bottom: 6px;
+/* =========================================================
+   3. HEADER
+   ========================================================= */
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
 }
 
-nav ul li a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 100%;
-  bottom: 0;
-  height: 2px;
-  background-color: var(--gold);
-  transition: right 0.25s ease;
-}
-
-nav ul li a:hover {
-  color: var(--gold);
-}
-
-nav ul li a:hover::after {
-  right: 0;
-}
-
+/* =========================================================
+   4. NAVIGATION
+   ========================================================= */
 nav {
-  background-color: var(--card);
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  background-color: #334155;
+  padding: 10px;
+  margin-bottom: 10px;
 }
 
 nav ul {
-  list-style: none;
   display: flex;
-  justify-content: center;
-  gap: 32px;
+  justify-content: center; /* or space-around */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
 }
 
-section {
-  background-color: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 32px;
-  margin-bottom: 40px;
-  box-shadow: var(--shadow);
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #ffffff;
 }
 
-section h2 {
-  font-size: 1.4rem;
-  margin-bottom: 14px;
+nav ul li a:hover {
+  color: #38bdf8; /* changes color on hover */
 }
 
-#about {
-  background-color: var(--gold-tint);
-  border-left: 8px solid var(--gold);
-  padding: 24px 28px;
-}
-
-#about p::first-letter {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 3rem;
-  font-weight: 800;
-  color: var(--gold);
-  float: left;
-  line-height: 0.85;
-  padding-right: 10px;
-  padding-top: 4px;
-}
-
+/* =========================================================
+   5. MAIN LAYOUT
+   ========================================================= */
 main {
   max-width: 800px;
   margin: 0 auto;
-  padding: 50px 20px 30px;
 }
 
-#courses h2::before {
-  content: "Course Catalog";
-  display: block;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 6px;
+section {
+  padding: 20px;
+  margin-bottom: 20px;
 }
 
+/* =========================================================
+   6. #about SECTION
+   ========================================================= */
+#about {
+  background-color: #eef2ff;
+  border-left: 6px solid #f97316; /* thick, bright left border */
+  padding: 20px;
+}
+
+/* =========================================================
+   7. TABLE
+   ========================================================= */
 .data-table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 16px;
-  font-size: 0.95rem;
 }
 
 .data-table th,
 .data-table td {
-  padding: 14px 12px;
+  padding: 12px;
   text-align: left;
 }
 
 .data-table th {
-  background-color: var(--ink);
-  color: var(--gold-light);
-  font-size: 0.78rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  background-color: #1e293b;
+  color: #ffffff;
 }
 
-.data-table tbody tr td {
-  border-bottom: 1px solid var(--border);
+.data-table td {
+  border-bottom: 1px solid #dddddd;
 }
 
-.data-table tbody tr:nth-child(odd) {
-  background-color: rgba(198, 148, 51, 0.05);
+/* Wrap tables in a container in the HTML, e.g. <div class="table-wrapper"> */
+.table-wrapper {
+  width: 100%;
 }
 
-.data-table tbody tr:hover {
-  background-color: rgba(198, 148, 51, 0.12);
-}
-
-.data-table tbody tr td:last-child {
-  font-weight: 600;
-  font-size: 0.85rem;
-}
-
-.data-table tbody tr:nth-child(1) td:last-child {
-  color: var(--teal);
-}
-
-.data-table tbody tr:nth-child(2) td:last-child {
-  color: var(--gold);
-}
-
-.data-table tbody tr:nth-child(3) td:last-child {
-  color: var(--rust);
-}
-
+/* =========================================================
+   8. FORM
+   ========================================================= */
 .form-container {
   background-color: #ffffff;
-  border: 1px solid var(--border);
+  border: 1px solid #dddddd;
   border-radius: 8px;
-  border-top: 4px solid var(--gold);
-  padding: 28px;
-}
-
-.form-container h2 {
-  margin-bottom: 6px;
-}
-
-.form-container > p {
-  color: #555555;
-  margin-bottom: 20px;
+  padding: 20px;
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
   gap: 5px;
-  margin-bottom: 20px;
-}
-
-.form-group label {
-  font-weight: 600;
-  font-size: 0.85rem;
-  color: var(--ink);
+  margin-bottom: 15px;
 }
 
 input[type="text"],
 select {
   width: 100%;
-  padding: 12px 14px;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 0.95rem;
-  color: #333333;
-  background-color: #fafafa;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-}
-
-select {
-  appearance: none;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23c69433' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>");
-  background-repeat: no-repeat;
-  background-position: right 12px center;
-  padding-right: 34px;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: inherit;
 }
 
 input[type="text"]:focus,
 select:focus {
-  outline: 2px solid var(--gold);
-  outline-offset: 2px;
-  border-color: var(--gold);
+  outline: 2px solid #38bdf8;
+  border-color: #38bdf8;
 }
 
 #submit-btn {
-  display: block;
-  width: 100%;
-  margin-top: 6px;
-  background-color: var(--gold);
-  background-image: linear-gradient(135deg, var(--gold) 0%, #b5822a 100%);
+  background-color: #f97316;
   color: #ffffff;
   font-weight: bold;
-  font-size: 0.85rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   border: none;
-  border-radius: 6px;
-  padding: 14px 24px;
+  border-radius: 4px;
+  padding: 12px 24px;
   cursor: pointer;
-  box-shadow: 0 6px 16px -6px rgba(198, 148, 51, 0.6);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 #submit-btn:hover {
-  cursor: pointer;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 20px -6px rgba(198, 148, 51, 0.75);
+  background-color: #ea580c;
 }
 
-footer {
-  text-align: center;
-  padding: 24px 20px;
-  background-color: var(--ink);
-  color: rgba(255, 255, 255, 0.65);
-  font-size: 0.8rem;
-}
-
-@media (max-width: 520px) {
-  header {
-    padding: 44px 16px 32px;
-  }
-
-  header h1 {
-    font-size: 1.7rem;
-  }
-
-  nav ul {
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-
-  section {
-    padding: 22px;
-  }
-}
+/* =========================================================
+   9. RESPONSIVE / MEDIA QUERIES
+   ========================================================= */
 @media (max-width: 768px) {
-
   nav ul {
     flex-direction: column;
     align-items: center;
-    gap: 15px;
   }
 
   main {
+    max-width: 100%;
     width: 95%;
-    padding: 20px 10px;
   }
 
   .form-container {
-    width: 100%;
+    width: 95%;
   }
 
-  .data-table {
-    display: block;
+  .table-wrapper {
     overflow-x: auto;
-    white-space: nowrap;
   }
-
 }
